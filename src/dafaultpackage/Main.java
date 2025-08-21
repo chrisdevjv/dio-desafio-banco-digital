@@ -13,5 +13,17 @@ public class Main {
 
         cc.imprimirExtrato();
         poupanca.imprimirExtrato();
+
+        Banco b1 = new Banco("Santander");
+
+        b1.adicionarCliente("Ana", 28);
+        b1.adicionarCliente("Bruno", 35);
+        b1.adicionarCliente("Clara", 22);
+        b1.adicionarCliente("Daniel", 41);
+        b1.adicionarCliente("Fernanda", 30);
+
+        b1.imprimirClientes();
+
+
     }
 }
